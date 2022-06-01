@@ -1,0 +1,32 @@
+<!-- C:\ENI_JavaScript\C03\miseEnPratique\index.html --> 
+<!DOCTYPE html> 
+<html lang="fr"> 
+ 
+<head> 
+   <meta charset="UTF-8"> 
+   <title>ENI éditions</title> 
+</head> 
+ 
+ 
+<body> 
+   <script> 
+        let tableau = ['a', 'b', 6, 'd', 3, 'b', 99, 'e', 6, 'e', 'c', 15, 'f' , 8, 'b', 6, 'f', 5, 'b', 338576, 'f', 057, 'e']; 
+        
+        // Afficher le premier élément d'un tableau 
+        document.writeln("Le premier élément du tableau est :" + tableau[0] + "</br>");
+        
+        // Additionner les éléments 3 et 5 et afficher le résultat 
+        let res1 = tableau[2] + tableau[4];
+        document.writeln("L'adition des éléments 3 et 5 donne :" + res1 + "</br>");
+
+        let alphabet = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm' , 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x','y','z'];
+       
+        let elementToFind = tableau[7];
+        let index = alphabet.indexOf(elementToFind);
+
+        document.writeln("L'index de l'élément " + elementToFind  + " dans le tableau alphabet est le " + index + "</br>");
+   
+   </script> 
+</body> 
+ 
+</html> 
